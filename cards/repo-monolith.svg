@@ -10,19 +10,15 @@
 </style>
 <rect x="0.5" y="0.5" width="284.333" height="175" rx="16" fill="#F5F3ED" stroke="#E1DCD0" stroke-width="1"/>
 
-<!-- Tag + corner arrow -->
 <rect x="22.0" y="24" width="7" height="7" rx="1.8" fill="#D9381E"/>
 <text class="mono" x="36.0" y="31" font-size="9.5" font-weight="500" letter-spacing="1.5" fill="#7C786F">OS · HARDWARE</text>
 <text class="mono arr" x="262.0" y="32" font-size="14" text-anchor="end" fill="#111113">↗</text>
 
-<!-- Repo name -->
 <text class="syne" x="22.0" y="70" font-size="18.5" letter-spacing="-0.5" fill="#111113">monolith-cinema-os</text>
 
-<!-- Tight 2-line description -->
 <text class="sans" x="22.0" y="97" font-size="12.8" fill="#4F4D47">1080p home-cinema OS, hw unlocker</text>
 <text class="sans" x="22.0" y="115" font-size="12.8" fill="#4F4D47">&amp; :8080 PWA for 1 GB projectors.</text>
 
-<!-- Footer divider + language & live stars/badge -->
 <line x1="22.0" y1="138" x2="262.0" y2="138" stroke="#DFD9CC" stroke-width="1"/>
 <circle cx="26.5" cy="156.5" r="4" fill="#b07219"/>
 <text class="mono" x="37.0" y="160" font-size="10" font-weight="500" fill="#4F4D47">Java</text>

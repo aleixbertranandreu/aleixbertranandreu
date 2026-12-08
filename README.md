@@ -1,9 +1,9 @@
 <div align="center">
 
-<img src="cards/hero.svg" width="100%" alt="Aleix Bertran — Software & AI engineering at Eurecat" /><br>
-<a href="https://github.com/aleixbertranandreu/monolith-cinema-os"><img src="cards/pillar-hardware.svg" width="33.333%" alt="01 Hardware — 1080p on 1 GB RAM" /></a><a href="https://github.com/TrashUQ/TrashUQ"><img src="cards/pillar-research.svg" width="33.333%" alt="02 Research — CCIA 2026 1st Author" /></a><a href="https://github.com/aleixbertranandreu/inditex-visual-search"><img src="cards/pillar-systems.svg" width="33.333%" alt="03 Vision & IoT — Sub-10ms retrieval" /></a><br>
+<img src="cards/hero.svg" width="100%" alt="Aleix Bertran — Hardware, Edge AI, and minimalist software" /><br>
+<a href="https://github.com/aleixbertranandreu/monolith-cinema-os"><img src="cards/pillar-hardware.svg" width="33.333%" alt="01 Hardware — 1080p on 1 GB RAM" /></a><a href="https://github.com/TrashUQ/TrashUQ"><img src="cards/pillar-edge.svg" width="33.333%" alt="02 Edge AI — SR-6bit on microcontrollers" /></a><a href="https://github.com/aleixbertranandreu/inditex-visual-search"><img src="cards/pillar-vision.svg" width="33.333%" alt="03 Vision — Sub-10ms retrieval" /></a><br>
+<img src="cards/craft.svg" width="60%" alt="Playground & Toolkit" /><img src="cards/now.svg" width="40%" alt="Now in Lleida — Small silicon, sharp craft" /><br>
 <img src="cards/heatmap.svg" width="100%" alt="52-week contribution heatmap" /><br>
-<img src="cards/activity.svg" width="100%" alt="12-month shipping cadence" /><br>
 <a href="https://github.com/aleixbertranandreu/monolith-cinema-os"><img src="cards/repo-monolith.svg" width="33.333%" alt="monolith-cinema-os" /></a><a href="https://github.com/TrashUQ/TrashUQ"><img src="cards/repo-trashuq.svg" width="33.333%" alt="TrashUQ" /></a><a href="https://github.com/aleixbertranandreu/inditex-visual-search"><img src="cards/repo-visual.svg" width="33.333%" alt="inditex-visual-search" /></a>
 
 <br>
