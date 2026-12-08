@@ -62,7 +62,7 @@
 <!-- Hairline + bottom ledger -->
 <g class="rise r4">
   <line x1="42" y1="314" x2="454" y2="314" stroke="#DFD9CC" stroke-width="1"/>
-  <text class="mono" x="42" y="340" font-size="10" font-weight="500" letter-spacing="1.1" fill="#7C786F">LLEIDA, ES<tspan fill="#B6B0A2">  ·  </tspan><tspan fill="#111113">CCIA '26 1ST AUTHOR</tspan><tspan fill="#B6B0A2">  ·  </tspan><tspan fill="#D9381E">805 COMMITS/YR</tspan></text>
+  <text class="mono" x="42" y="340" font-size="10" font-weight="500" letter-spacing="1.1" fill="#7C786F">LLEIDA, ES<tspan fill="#B6B0A2">  ·  </tspan><tspan fill="#111113">CCIA '26 1ST AUTHOR</tspan><tspan fill="#B6B0A2">  ·  </tspan><tspan fill="#D9381E">806 COMMITS/YR</tspan></text>
 </g>
 
 <!-- Right kinetic architectural viewport -->
