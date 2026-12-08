@@ -1,68 +1,23 @@
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg" />
-    <img alt="Aleix Bertran — Systems, Edge AI & Design Engineering" src="assets/hero-dark.svg" width="100%" />
-  </picture>
-</p>
+<div align="center">
 
-<table>
-  <tr>
-    <td width="50%" align="center">
-      <a href="https://github.com/aleixbertranandreu/monolith-cinema-os">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="assets/sheet-01-dark.gif" />
-          <source media="(prefers-color-scheme: light)" srcset="assets/sheet-01-light.gif" />
-          <img alt="01A — Monolith Cinema OS" src="assets/sheet-01-dark.gif" width="100%" />
-        </picture>
-      </a>
-    </td>
-    <td width="50%" align="center">
-      <a href="https://github.com/TrashUQ/TrashUQ">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="assets/sheet-02-dark.png" />
-          <source media="(prefers-color-scheme: light)" srcset="assets/sheet-02-light.png" />
-          <img alt="02A — TrashUQ CCIA 2026" src="assets/sheet-02-dark.png" width="100%" />
-        </picture>
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center">
-      <a href="https://github.com/WeAreBru/bru">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="assets/sheet-03-dark.png" />
-          <source media="(prefers-color-scheme: light)" srcset="assets/sheet-03-light.png" />
-          <img alt="03A — B.R.U HackUPC 2026" src="assets/sheet-03-dark.png" width="100%" />
-        </picture>
-      </a>
-    </td>
-    <td width="50%" align="center">
-      <a href="https://github.com/aleixbertranandreu/inditex-visual-search">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="assets/sheet-04-dark.png" />
-          <source media="(prefers-color-scheme: light)" srcset="assets/sheet-04-light.png" />
-          <img alt="04A — Multimodal Visual Search" src="assets/sheet-04-dark.png" width="100%" />
-        </picture>
-      </a>
-    </td>
-  </tr>
-</table>
+<img src="cards/hero.svg" width="100%" alt="Aleix Bertran — Software & AI engineering at Eurecat" /><br>
+<a href="https://github.com/aleixbertranandreu/monolith-cinema-os"><img src="cards/pillar-hardware.svg" width="33.333%" alt="01 Hardware — 1080p on 1 GB RAM" /></a><a href="https://github.com/TrashUQ/TrashUQ"><img src="cards/pillar-research.svg" width="33.333%" alt="02 Research — CCIA 2026 1st Author" /></a><a href="https://github.com/aleixbertranandreu/inditex-visual-search"><img src="cards/pillar-systems.svg" width="33.333%" alt="03 Vision & IoT — Sub-10ms retrieval" /></a><br>
+<img src="cards/heatmap.svg" width="100%" alt="52-week contribution heatmap" /><br>
+<img src="cards/activity.svg" width="100%" alt="12-month shipping cadence" /><br>
+<a href="https://github.com/aleixbertranandreu/monolith-cinema-os"><img src="cards/repo-monolith.svg" width="33.333%" alt="monolith-cinema-os" /></a><a href="https://github.com/TrashUQ/TrashUQ"><img src="cards/repo-trashuq.svg" width="33.333%" alt="TrashUQ" /></a><a href="https://github.com/aleixbertranandreu/inditex-visual-search"><img src="cards/repo-visual.svg" width="33.333%" alt="inditex-visual-search" /></a>
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="assets/footer-light.svg" />
-    <img alt="Archive Index" src="assets/footer-dark.svg" width="100%" />
-  </picture>
-</p>
+<br>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/aleixbertranandreu"><code>LINKEDIN</code></a>
-  &nbsp;&nbsp;&middot;&nbsp;&nbsp;
-  <a href="mailto:aleixbertranandreu@gmail.com"><code>EMAIL</code></a>
-  &nbsp;&nbsp;&middot;&nbsp;&nbsp;
-  <a href="https://github.com/LleidaHack"><code>LLEIDAHACK</code></a>
-  &nbsp;&nbsp;&middot;&nbsp;&nbsp;
-  <a href="https://github.com/TrashUQ"><code>TRASHUQ</code></a>
-</p>
+<sub>
+  <a href="https://www.linkedin.com/in/aleixbertranandreu">linkedin</a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="mailto:aleixbertranandreu@gmail.com">email</a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://github.com/LleidaHack">lleidahack</a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://github.com/TrashUQ">trashuq</a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://github.com/WeAreBru/bru">wearebru</a>
+</sub>
+
+</div>
