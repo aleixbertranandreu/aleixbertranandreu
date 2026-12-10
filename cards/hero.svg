@@ -48,6 +48,6 @@
 <!-- Hairline + clean personal ledger -->
 <g class="rise r4">
   <line x1="42" y1="316" x2="462" y2="316" stroke="#DFD9CC" stroke-width="1"/>
-  <text class="mono" x="42" y="342" font-size="10" font-weight="500" letter-spacing="1.2" fill="#7C786F">LLEIDAHACK<tspan fill="#B6B0A2">  ·  </tspan><tspan fill="#111113">OPEN SOURCE</tspan><tspan fill="#B6B0A2">  ·  </tspan><tspan fill="#D9381E">807 COMMITS / YR</tspan></text>
+  <text class="mono" x="42" y="342" font-size="10" font-weight="500" letter-spacing="1.2" fill="#7C786F">LLEIDAHACK<tspan fill="#B6B0A2">  ·  </tspan><tspan fill="#111113">OPEN SOURCE</tspan><tspan fill="#B6B0A2">  ·  </tspan><tspan fill="#D9381E">808 COMMITS / YR</tspan></text>
 </g>
 </svg>
