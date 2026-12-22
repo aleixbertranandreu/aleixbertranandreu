@@ -588,7 +588,7 @@ def render_now_card() -> str:
 
 <!-- Personal quick signals -->
 <text class="mono" x="{ox+26}" y="158" font-size="9.5" font-weight="500" letter-spacing="1.3" fill="{INK_MUTE}">BUILDING</text>
-<text class="sans" x="{ox+108}" y="158" font-size="13" font-weight="600" fill="{INK}">Monolith Cinema OS</text>
+<text class="sans" x="{ox+108}" y="158" font-size="13" font-weight="600" fill="{INK}">PodStudio</text>
 
 <text class="mono" x="{ox+26}" y="185" font-size="9.5" font-weight="500" letter-spacing="1.3" fill="{INK_MUTE}">CREW</text>
 <text class="sans" x="{ox+108}" y="185" font-size="13" fill="{INK_MID}">LleidaHack TechMeetings</text>
