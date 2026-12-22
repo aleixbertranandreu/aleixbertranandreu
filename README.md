@@ -1,24 +1,16 @@
 <div align="center">
 
-<img src="cards/hero.svg" width="100%" alt="Aleix Bertran — Hardware, Edge AI, and minimalist software" /><br>
-<a href="https://github.com/aleixbertranandreu/podstudio"><img src="cards/podstudio.webp" width="100%" alt="PodStudio — AirPods and Beats on the Linux desktop" /></a><br>
-<a href="https://github.com/aleixbertranandreu/monolith-cinema-os"><img src="cards/pillar-hardware.svg" width="33.333%" alt="01 Hardware — 1080p on 1 GB RAM" /></a><a href="https://github.com/TrashUQ/TrashUQ"><img src="cards/pillar-edge.svg" width="33.333%" alt="02 Edge AI — SR-6bit on microcontrollers" /></a><a href="https://github.com/aleixbertranandreu/inditex-visual-search"><img src="cards/pillar-vision.svg" width="33.333%" alt="03 Vision — Sub-10ms retrieval" /></a><br>
-<img src="cards/craft.svg" width="60%" alt="Playground & Toolkit" /><img src="cards/now.svg" width="40%" alt="Now in Lleida — Small silicon, sharp craft" /><br>
-<img src="cards/heatmap.svg" width="100%" alt="52-week contribution heatmap" /><br>
-<a href="https://github.com/aleixbertranandreu/monolith-cinema-os"><img src="cards/repo-monolith.svg" width="33.333%" alt="monolith-cinema-os" /></a><a href="https://github.com/TrashUQ/TrashUQ"><img src="cards/repo-trashuq.svg" width="33.333%" alt="TrashUQ" /></a><a href="https://github.com/aleixbertranandreu/inditex-visual-search"><img src="cards/repo-visual.svg" width="33.333%" alt="inditex-visual-search" /></a>
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="cards/hero-still.webp"><img src="cards/hero.webp" width="100%" alt="A projector lights a wall with the name Aleix Bertran. On the table, a toy cow, a small Linux board, a pair of earbuds and a globe. The next slides say: AI engineer, down to the metal. Also fixed this projector."></picture>
+
+<a href="https://github.com/TrashUQ/TrashUQ"><img src="cards/trashuq.webp" width="49.3%" alt="TrashUQ: small boards that learn together"></a>
+<a href="https://github.com/aleixbertranandreu/EgressMap"><img src="cards/egressmap.webp" width="49.3%" alt="EgressMap: where a website sends your data"></a>
+<a href="https://github.com/aleixbertranandreu/monolith-cinema-os"><img src="cards/monolith.webp" width="49.3%" alt="Monolith Cinema: real 1080p from a 1 GB projector"></a>
+<a href="https://github.com/aleixbertranandreu/podstudio"><img src="cards/podstudio.webp" width="49.3%" alt="PodStudio: AirPods and Beats on Linux"></a>
 
 <br>
 
-<sub>
-  <a href="https://www.linkedin.com/in/aleixbertranandreu">linkedin</a>
-  &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="mailto:aleixbertranandreu@gmail.com">email</a>
-  &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="https://github.com/LleidaHack">lleidahack</a>
-  &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="https://github.com/TrashUQ">trashuq</a>
-  &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="https://github.com/WeAreBru/bru">wearebru</a>
-</sub>
+[LinkedIn](https://www.linkedin.com/in/aleixbertranandreu) &nbsp;&nbsp;·&nbsp;&nbsp; [Email](mailto:aleixbertranandreu@gmail.com) &nbsp;&nbsp;·&nbsp;&nbsp; Lleida
+
+<sub>TrashUQ and EgressMap are team work. The TrashUQ paper was accepted at CCIA 2026.<br>Nothing here is a photo: <a href="art">every object is modelled in code</a>.</sub>
 
 </div>
