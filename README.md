@@ -9,7 +9,7 @@
 
 <br>
 
-[aleixbertran.work](https://aleixbertran.work) &nbsp;&nbsp;·&nbsp;&nbsp; [LinkedIn](https://www.linkedin.com/in/aleixbertranandreu) &nbsp;&nbsp;·&nbsp;&nbsp; [Email](mailto:aleixbertranandreu@gmail.com) &nbsp;&nbsp;·&nbsp;&nbsp; Lleida
+[aleixbertran.work](https://aleixbertran.work) &nbsp;&nbsp;·&nbsp;&nbsp; [LinkedIn](https://www.linkedin.com/in/aleix-bertran-andreu-620591392) &nbsp;&nbsp;·&nbsp;&nbsp; [Email](mailto:aleixbertranandreu@gmail.com) &nbsp;&nbsp;·&nbsp;&nbsp; Lleida
 
 <sub>TrashUQ and EgressMap are team work. The TrashUQ paper was accepted at CCIA 2026.<br>Nothing here is a photo: <a href="art">every object is modelled in code</a>.</sub>
 
