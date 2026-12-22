@@ -9,7 +9,7 @@ OUT = HERE.parent / "cards"
 IN = Path(sys.argv[1]) if len(sys.argv) > 1 else Path()
 CARDS = {
     "monolith": ((42, 36, 33), (250, 244, 236), "Monolith Cinema", "Real 1080p from a 1 GB projector"),
-    "podstudio": ((255, 84, 38), (22, 8, 4), "PodStudio", "AirPods and Beats on Linux"),
+    "earbuds": ((255, 84, 38), (22, 8, 4), "PodStudio", "AirPods and Beats on Linux"),
     "trashuq": ((243, 239, 230), (22, 8, 4), "TrashUQ", "Small boards that learn together"),
     "egressmap": ((36, 92, 255), (244, 247, 255), "EgressMap", "Where a website sends your data"),
 }

@@ -92,7 +92,7 @@ def place(ob, loc, turn=0.0, size=1.0, tilt=0.0):
 # object, wall colour, light it gives, camera target and distance, turn, size, extra height
 TILES = {
     "monolith": (["projector"], (20, 17, 16), 6.0, (0, 5.6), 38, 180 + 28, 1.0),
-    "podstudio": (["buds"], (255, 84, 38), 2.2, (0, 3.4), 23, -14, 1.2),
+    "earbuds": (["buds"], (255, 84, 38), 2.2, (0, 3.4), 23, -14, 1.2),
     "trashuq": (["board"], (243, 239, 230), 1.5, (0, 3.9), 25, 16, 1.05),
     "egressmap": (["ball", "meridian", "stand"], (36, 92, 255), 2.2, (0, 6.4), 40, None, 1.0),
 }
@@ -137,7 +137,7 @@ def tile(opt, out, tex, mix, wall, cam):
     cam.location = (x, -dist, z + dist * 0.16)
     cam.rotation_euler = (Vector((x, 0, z + dist * 0.06)) - cam.location).to_track_quat("-Z", "Y").to_euler()
     for l in ("fill", "edge"):
-        bpy.data.lights[l].energy *= {"podstudio": 2.5, "trashuq": 2.9, "egressmap": 3.2, "monolith": 2.7}[name]
+        bpy.data.lights[l].energy *= {"earbuds": 2.5, "trashuq": 2.9, "egressmap": 3.2, "monolith": 2.7}[name]
     s.render.resolution_x, s.render.resolution_y = opt["--px"], round(opt["--px"] * 0.8)
     s.render.filepath = os.path.join(out, f"{name}.png")
     bpy.ops.render.render(write_still=True)
